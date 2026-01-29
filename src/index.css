@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base para que Tailwind controle el layout */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+:root{
+  --bg-primary: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #F5F5F5;
+
+  --text-primary: #1f2937;     /* gris oscuro */
+  --text-secondary: #6b7280;   /* gris medio */
+
+  --button-primary: #EC4899;   /* rosa */
+  --pink-medium: #F472B6;      /* rosa suave */
+  --accent-line: #EC4899;      /* línea rosa */
+
+  --border-color: #E5E7EB;     /* borde gris claro */
+}
